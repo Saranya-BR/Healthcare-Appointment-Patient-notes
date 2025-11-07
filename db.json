@@ -1,0 +1,348 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Priya Nair",
+      "specialty": "Cardiology",
+      "contact": "9876543210"
+    },
+    {
+      "id": "2",
+      "name": "Dr. Arun Kumar",
+      "specialty": "Dermatology",
+      "contact": "9988776655"
+    },
+    {
+      "id": "3",
+      "name": "Dr. Meena Sharma",
+      "specialty": "Neurology",
+      "contact": "9876501234"
+    },
+    {
+      "id": "4",
+      "name": "Dr. Karthik R",
+      "specialty": "Orthopedics",
+      "contact": "9876541122"
+    },
+    {
+      "id": "5",
+      "name": "Dr. Anjali S",
+      "specialty": "Pediatrics",
+      "contact": "9876549988"
+    },
+    {
+      "id": "6",
+      "name": "Dr. Rajesh P",
+      "specialty": "Gastroenterology",
+      "contact": "9876543344"
+    },
+    {
+      "id": "7",
+      "name": "Dr. Sneha Varma",
+      "specialty": "Psychiatry",
+      "contact": "9876598765"
+    },
+    {
+      "id": "8",
+      "name": "Dr. Rohan Iyer",
+      "specialty": "ENT Specialist",
+      "contact": "9876512345"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1",
+      "doctorId": "1",
+      "patient": "John Doe",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "id": "2",
+      "doctorId": "2",
+      "patient": "Jane Smith",
+      "status": "confirmed",
+      "notes": "Follow up after 2 weeks"
+    },
+    {
+      "id": "3",
+      "doctorId": "3",
+      "patient": "Alice Johnson",
+      "status": "failed",
+      "notes": ""
+    },
+    {
+      "id": "4",
+      "doctorId": "4",
+      "patient": "Bob Brown",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "id": "5",
+      "doctorId": "5",
+      "patient": "Kavya Patel",
+      "status": "pending",
+      "notes": "First visit"
+    },
+    {
+      "id": "f1e1",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "fever",
+      "tempId": 1762451465837,
+      "status": "draft"
+    },
+    {
+      "id": "3d3c",
+      "patient": "saranya",
+      "doctorId": "3",
+      "notes": "pain"
+    },
+    {
+      "id": "0b3b",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "fever"
+    },
+    {
+      "id": "a679",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "fever"
+    },
+    {
+      "status": "confirmed",
+      "id": "2dde"
+    },
+    {
+      "status": "rejected",
+      "id": "c939"
+    },
+    {
+      "status": "confirmed",
+      "id": "e12f"
+    },
+    {
+      "id": "110f",
+      "patient": "nandhini",
+      "doctorId": "3",
+      "notes": "regular checkup"
+    }
+  ],
+  "drafts": [
+    {
+      "id": "1",
+      "doctorId": "1",
+      "patient": "Ravi Kumar",
+      "notes": "Check blood pressure",
+      "status": "draft"
+    },
+    {
+      "id": "2",
+      "doctorId": "5",
+      "patient": "Anita Sharma",
+      "notes": "Routine checkup",
+      "status": "draft"
+    },
+    {
+      "id": "3",
+      "doctorId": "6",
+      "patient": "Vikram Singh",
+      "notes": "Digestive issue",
+      "status": "draft"
+    },
+    {
+      "id": "4",
+      "doctorId": "7",
+      "patient": "Manoj Kumar",
+      "notes": "Follow-up for therapy",
+      "status": "draft"
+    },
+    {
+      "id": "5",
+      "doctorId": "8",
+      "patient": "Priya Raj",
+      "notes": "Ear infection observation",
+      "status": "draft"
+    },
+    {
+      "id": "1762427866564",
+      "patient": "saranya",
+      "doctorId": "3",
+      "notes": "fever"
+    },
+    {
+      "id": "e5c3",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "fever"
+    },
+    {
+      "id": "bee5",
+      "patient": "saranya",
+      "doctorId": "1",
+      "notes": "red eyes"
+    },
+    {
+      "id": "f7fe",
+      "patient": "gvhb",
+      "doctorId": "3",
+      "notes": "nmnmn"
+    },
+    {
+      "id": "35db",
+      "patient": "sradsv",
+      "doctorId": "2",
+      "notes": "sdfsdgvfv"
+    },
+    {
+      "id": "1e53",
+      "patient": "fdfgf",
+      "doctorId": "2",
+      "notes": "fdgfd"
+    },
+    {
+      "id": "62aa",
+      "patient": "saranya",
+      "doctorId": "1",
+      "notes": "heart pain"
+    },
+    {
+      "id": "8400",
+      "patient": "saranya",
+      "doctorId": "3",
+      "notes": "pain"
+    },
+    {
+      "id": "e977",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "sdcadfa"
+    },
+    {
+      "id": "f126",
+      "patient": "ter",
+      "doctorId": "1",
+      "notes": "thyshs"
+    },
+    {
+      "id": "ead1",
+      "patient": "nbnb",
+      "doctorId": "2",
+      "notes": "nbnn"
+    },
+    {
+      "id": "eec9",
+      "patient": "rtrt",
+      "doctorId": "2",
+      "notes": "fdgxdf"
+    },
+    {
+      "id": "c2aa",
+      "patient": "dfdg",
+      "doctorId": "1",
+      "notes": "fgzfg"
+    },
+    {
+      "id": "211a",
+      "patient": "zcxv",
+      "doctorId": "6",
+      "notes": "fgxd"
+    },
+    {
+      "id": "8d66",
+      "patient": "hshxdfgfd",
+      "doctorId": "2",
+      "notes": "trhdr"
+    },
+    {
+      "id": "42be",
+      "patient": "dfndmf",
+      "doctorId": "2",
+      "notes": "fdgdf"
+    },
+    {
+      "id": "06d8",
+      "patient": "sdgf",
+      "doctorId": "2",
+      "notes": "dgs"
+    },
+    {
+      "id": "82f6",
+      "patient": "fdfgf",
+      "doctorId": "2",
+      "notes": "hjjn,nm"
+    },
+    {
+      "id": "064c",
+      "patient": "fdfgf",
+      "doctorId": "2",
+      "notes": "vxcv",
+      "tempId": 1762450194147,
+      "status": "draft"
+    },
+    {
+      "id": "297c",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "deep"
+    },
+    {
+      "id": "cdbc",
+      "patient": "saranya",
+      "doctorId": "1",
+      "notes": "sd"
+    },
+    {
+      "id": "17b0",
+      "patient": "fdfgf",
+      "doctorId": "2",
+      "notes": "df"
+    },
+    {
+      "id": "a63e",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "fever",
+      "tempId": 1762451465837,
+      "status": "draft"
+    },
+    {
+      "id": "c4a2",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "fever"
+    },
+    {
+      "id": "2dde",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "pain"
+    },
+    {
+      "id": "2a43",
+      "patient": "nandhini",
+      "doctorId": "1",
+      "notes": "sd"
+    },
+    {
+      "id": "e3ca",
+      "patient": "nandhini",
+      "doctorId": "1",
+      "notes": "sd"
+    },
+    {
+      "id": "c939",
+      "patient": "saranya",
+      "doctorId": "2",
+      "notes": "good"
+    },
+    {
+      "id": "e12f",
+      "patient": "saranya",
+      "doctorId": "4",
+      "notes": "red eyes"
+    }
+  ]
+}
